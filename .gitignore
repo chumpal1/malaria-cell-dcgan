@@ -1,0 +1,11 @@
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.pyc
+.venv/
+data/
+*.csv
+*.xlsx
+training_checkpoints/
+image_at_epoch_*.png
+dcgan.gif
