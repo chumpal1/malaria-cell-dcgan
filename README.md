@@ -2,7 +2,7 @@
 
 A Deep Convolutional GAN trained to generate 64×64 RGB images of red blood cells from the NIH Malaria dataset, with a diagnostic look at why training broke down.
 
-Built for **MET CS 767** at Boston University. It is adapted from the [TensorFlow DCGAN tutorial](https://www.tensorflow.org/tutorials/generative/dcgan) (Apache 2.0) and course materials by Prof. Eric Braude.
+Adapted from the [TensorFlow DCGAN tutorial](https://www.tensorflow.org/tutorials/generative/dcgan) (Apache 2.0), as edited by Prof. Eric Braude.
 
 ## What's in the notebook
 
